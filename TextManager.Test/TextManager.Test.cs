@@ -4,17 +4,20 @@ using Moq;
 using Match = System.Text.RegularExpressions.Match;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Logging.Abstractions;
+using Microsoft.VisualBasic;
 
 namespace TextManager.Test
 {
     public class TextManagerTest
     {
         TextManager TextManagerGlobal;
+        ILogger<TextManager> loggerTextManager;
 
         public TextManagerTest()
         {
-            // Arrange
-            TextManagerGlobal = new TextManager("hola hola desde xunit", NullLogger<TextManager>.Instance);
+            var mock = new Mock<ILogger<TextManager>>();
+            loggerTextManager = mock.Object;
+            TextManagerGlobal = new TextManager("hola hola desde xunit", loggerTextManager);
         }
 
         [Theory]
@@ -23,7 +26,7 @@ namespace TextManager.Test
         public void CountWords_(string text, int expected)
         {
             // Arrange
-            TextManager textManager = new TextManager(text, NullLogger<TextManager>.Instance);
+            TextManager textManager = new TextManager(text, loggerTextManager);
 
             // Act
             var wordCount = textManager.CountWords();
@@ -38,7 +41,7 @@ namespace TextManager.Test
         public void CountWords_ClassData(string text, int expected)
         {
             // Arrange
-            TextManager textManager = new TextManager(text, NullLogger<TextManager>.Instance);
+            TextManager textManager = new TextManager(text, loggerTextManager);
 
             // Act
             var wordCount = textManager.CountWords();
@@ -53,7 +56,7 @@ namespace TextManager.Test
         {
             // Arrange
             string testText = "Text";
-            TextManager textManager = new TextManager(testText, NullLogger<TextManager>.Instance);
+            TextManager textManager = new TextManager(testText, loggerTextManager);
 
             // Act
             int wordCount = textManager.CountWords();
@@ -66,7 +69,7 @@ namespace TextManager.Test
         public void CountWords_NotZero_Mock()
         {
             // Arrange
-            var mockTextManager = new Mock<TextManager>("Text", NullLogger<TextManager>.Instance);
+            var mockTextManager = new Mock<TextManager>("Text", loggerTextManager);
             mockTextManager.Setup(tm => tm.CountWords()).Returns(1);
 
             // Act

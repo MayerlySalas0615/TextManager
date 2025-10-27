@@ -10,3 +10,4 @@ C:\UDEMY\TextManager\TextManager\obj\Debug\net9.0\refint\TextManager.dll
 C:\UDEMY\TextManager\TextManager\obj\Debug\net9.0\TextManager.pdb
 C:\UDEMY\TextManager\TextManager\obj\Debug\net9.0\ref\TextManager.dll
 C:\UDEMY\TextManager\TextManager\obj\Debug\net9.0\TextManager.csproj.AssemblyReference.cache
+C:\UDEMY\TextManager\TextManager\obj\Debug\net9.0\TextManager.sourcelink.json
