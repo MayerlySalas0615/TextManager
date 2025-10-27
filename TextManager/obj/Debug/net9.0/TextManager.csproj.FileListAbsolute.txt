@@ -1,0 +1,12 @@
+C:\UDEMY\TextManager\TextManager\bin\Debug\net9.0\TextManager.deps.json
+C:\UDEMY\TextManager\TextManager\bin\Debug\net9.0\TextManager.dll
+C:\UDEMY\TextManager\TextManager\bin\Debug\net9.0\TextManager.pdb
+C:\UDEMY\TextManager\TextManager\obj\Debug\net9.0\TextManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\UDEMY\TextManager\TextManager\obj\Debug\net9.0\TextManager.AssemblyInfoInputs.cache
+C:\UDEMY\TextManager\TextManager\obj\Debug\net9.0\TextManager.AssemblyInfo.cs
+C:\UDEMY\TextManager\TextManager\obj\Debug\net9.0\TextManager.csproj.CoreCompileInputs.cache
+C:\UDEMY\TextManager\TextManager\obj\Debug\net9.0\TextManager.dll
+C:\UDEMY\TextManager\TextManager\obj\Debug\net9.0\refint\TextManager.dll
+C:\UDEMY\TextManager\TextManager\obj\Debug\net9.0\TextManager.pdb
+C:\UDEMY\TextManager\TextManager\obj\Debug\net9.0\ref\TextManager.dll
+C:\UDEMY\TextManager\TextManager\obj\Debug\net9.0\TextManager.csproj.AssemblyReference.cache
